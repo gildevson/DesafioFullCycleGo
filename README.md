@@ -47,8 +47,12 @@ Full Cycle Rocks!!
 
 ## Imagem no Docker Hub
 
-A imagem está disponível publicamente:
+A imagem está disponível publicamente em:
+
+https://hub.docker.com/repository/docker/gildevso/fullcycle/general
+
+Para baixar e rodar:
 
 ```bash
-docker pull gildevso/fullcycle
+docker run gildevso/fullcycle
 ```
